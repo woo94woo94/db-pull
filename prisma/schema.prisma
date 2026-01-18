@@ -1,0 +1,11 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// 아래에 db pull 실행 시 자동으로 모델이 생성됩니다.
+// npm run db:pull 명령어를 실행하세요.
